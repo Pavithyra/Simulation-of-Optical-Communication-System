@@ -40,7 +40,7 @@ TABULATION:
 
   ## Result:
   
-  Hence it is verified.
+  The simulation of opticperformer was caluculated and verified.
 
 
 
